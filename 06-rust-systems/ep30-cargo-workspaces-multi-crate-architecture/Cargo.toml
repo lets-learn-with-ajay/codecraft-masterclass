@@ -1,0 +1,12 @@
+[package]
+name = "ep30-cargo-workspaces-multi-crate-architecture"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+default = ["metrics", "compression"]
+compression = []
+encryption = []
+metrics = []
+
+[dependencies]
