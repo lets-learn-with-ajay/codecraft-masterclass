@@ -1,0 +1,6 @@
+[package]
+name = "ep31_automated_testing"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
