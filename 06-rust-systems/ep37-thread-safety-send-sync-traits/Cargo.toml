@@ -1,0 +1,6 @@
+[package]
+name = "ep37_send_sync_thread_safety"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
